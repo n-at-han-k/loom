@@ -5,6 +5,8 @@
 
 # Loom
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/n-at-han-k/loom)
+
 > [!CAUTION]
 > **Loom is a research project. If your name is not Geoffrey Huntley then do not use.**
 >
